@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0A192F"/>
+  <rect x="32" y="32" width="448" height="448" rx="92" stroke="#1E3A5F" stroke-width="4"/>
+  <!-- Left page -->
+  <path d="M116 146C116 132.745 126.745 122 140 122H238C247.941 122 256 130.059 256 140V374C256 364.059 247.941 356 238 356H140C126.745 356 116 345.255 116 332V146Z" fill="#059669"/>
+  <!-- Right page -->
+  <path d="M396 146C396 132.745 385.255 122 372 122H274C264.059 122 256 130.059 256 140V374C256 364.059 264.059 356 274 356H372C385.255 356 396 345.255 396 332V146Z" fill="#FFFFFF"/>
+  <!-- Gold bookmark ribbon -->
+  <path d="M312 122H352V244L332 226L312 244V122Z" fill="#F59E0B"/>
+  <!-- Spine shadow -->
+  <rect x="252" y="132" width="8" height="238" rx="4" fill="#0A192F" fill-opacity="0.22"/>
+  <!-- Page lines -->
+  <rect x="144" y="168" width="80" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="144" y="198" width="64" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.65"/>
+  <rect x="144" y="226" width="76" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.65"/>
+  <rect x="284" y="268" width="80" height="10" rx="5" fill="#0A192F" fill-opacity="0.25"/>
+  <rect x="284" y="296" width="64" height="10" rx="5" fill="#0A192F" fill-opacity="0.25"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "BOIGHOR (বইঘর)",
+  "description": "BOIGHOR (বইঘর) — বাংলাদেশের শিক্ষার্থীদের ডিজিটাল পাঠ্যবই, নোটস ও গাইড, অডিও রিডার ও ওসিআর লার্নিং ওয়েব অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
