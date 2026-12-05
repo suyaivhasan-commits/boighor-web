@@ -3,7 +3,11 @@
 <html lang="bn">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
 
     <!-- Website Title -->
     <title>BOIGHOR (বইঘর) — ডিজিটাল পাঠ্যবই ও লার্নিং পোর্টাল</title>
@@ -11,8 +15,11 @@
     <!-- SEO Description -->
     <meta
       name="description"
-      content="BOIGHOR (বইঘর) — বাংলাদেশের শিক্ষার্থীদের ডিজিটাল পাঠ্যবই, নোটস ও গাইড, অডিও রিডার ও ওসিআর লার্নিং ওয়েব অ্যাপ।"
+      content="BOIGHOR (বইঘর) — বাংলাদেশের শিক্ষার্থীদের জন্য ডিজিটাল পাঠ্যবই, নোটস ও গাইড, অডিও রিডার ও OCR লার্নিং ওয়েব অ্যাপ।"
     />
+
+    <!-- Search Engine Indexing -->
+    <meta name="robots" content="index, follow" />
 
     <!-- Google Search Console Verification -->
     <meta
@@ -21,44 +28,91 @@
     />
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://boighor-web.vercel.app/" />
+    <link
+      rel="canonical"
+      href="https://boighor-web.vercel.app/"
+    />
 
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="bn_BD" />
     <meta property="og:site_name" content="BOIGHOR (বইঘর)" />
-    <meta property="og:title" content="BOIGHOR (বইঘর) — ডিজিটাল বই ও লার্নিং পোর্টাল" />
+
+    <meta
+      property="og:title"
+      content="BOIGHOR (বইঘর) — ডিজিটাল পাঠ্যবই ও লার্নিং পোর্টাল"
+    />
+
     <meta
       property="og:description"
       content="BOIGHOR-এর সঙ্গে পড়ুন, জানুন ও এগিয়ে চলুন। ডিজিটাল পাঠ্যবই, নোটস, গাইড ও লার্নিং সুবিধা এক জায়গায়।"
     />
-    <meta property="og:url" content="https://boighor-web.vercel.app/" />
 
-    <!-- Social Sharing Image -->
+    <meta
+      property="og:url"
+      content="https://boighor-web.vercel.app/"
+    />
+
+    <!-- Primary Social Sharing Image -->
     <meta
       property="og:image"
-      content="https://boighor-web.vercel.app/boighor-og.png"
+      content="https://boighor-web.vercel.app/BOIGHOR%20Bengali%20Digital%20Books%20Banner-1.png"
     />
-    <meta property="og:image:width" content="1648" />
-    <meta property="og:image:height" content="928" />
+
+    <meta
+      property="og:image:secure_url"
+      content="https://boighor-web.vercel.app/BOIGHOR%20Bengali%20Digital%20Books%20Banner-1.png"
+    />
+
+    <meta property="og:image:type" content="image/png" />
+
     <meta
       property="og:image:alt"
-      content="BOIGHOR (বইঘর) — পঞ্চম থেকে দ্বাদশ শ্রেণির বই ও গাইড"
+      content="BOIGHOR (বইঘর) — ডিজিটাল পাঠ্যবই ও লার্নিং পোর্টাল"
     />
-    <meta property="og:locale" content="bn_BD" />
+
+    <!-- Secondary Social Sharing Image -->
+    <meta
+      property="og:image"
+      content="https://boighor-web.vercel.app/Boighor%20Educational%20Book%20Platform%20Banner-4.png"
+    />
+
+    <meta
+      property="og:image:secure_url"
+      content="https://boighor-web.vercel.app/Boighor%20Educational%20Book%20Platform%20Banner-4.png"
+    />
+
+    <meta property="og:image:type" content="image/png" />
+
+    <meta
+      property="og:image:alt"
+      content="BOIGHOR Educational Book Platform Banner"
+    />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="BOIGHOR (বইঘর)" />
+
+    <meta
+      name="twitter:title"
+      content="BOIGHOR (বইঘর) — ডিজিটাল পাঠ্যবই ও লার্নিং পোর্টাল"
+    />
+
     <meta
       name="twitter:description"
       content="ডিজিটাল পাঠ্যবই, নোটস, গাইড ও লার্নিং ওয়েব অ্যাপ।"
     />
+
     <meta
       name="twitter:image"
-      content="https://boighor-web.vercel.app/boighor-og.png"
+      content="https://boighor-web.vercel.app/BOIGHOR%20Bengali%20Digital%20Books%20Banner-1.png"
     />
 
-    <!-- Structured Data (JSON-LD) -->
+    <meta
+      name="twitter:image:alt"
+      content="BOIGHOR (বইঘর) — ডিজিটাল বই ও লার্নিং পোর্টাল"
+    />
+
+    <!-- Structured Data: Website and Web Application -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -69,7 +123,7 @@
             "name": "BOIGHOR",
             "alternateName": "বইঘর",
             "url": "https://boighor-web.vercel.app/",
-            "description": "বাংলাদেশের শিক্ষার্থীদের জন্য ডিজিটাল পাঠ্যবই, নোটস ও গাইড, অডিও রিডার ও ওসিআর লার্নিং ওয়েবসাইট।",
+            "description": "বাংলাদেশের শিক্ষার্থীদের জন্য ডিজিটাল পাঠ্যবই, নোটস ও গাইড, অডিও রিডার ও OCR লার্নিং ওয়েবসাইট।",
             "inLanguage": "bn-BD"
           },
           {
@@ -97,10 +151,12 @@
     <meta name="theme-color" content="#0A192F" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+
     <meta
       name="apple-mobile-web-app-status-bar-style"
       content="black-translucent"
     />
+
     <meta name="apple-mobile-web-app-title" content="BOIGHOR" />
 
     <!-- Website Icons -->
@@ -109,7 +165,11 @@
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
 
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
@@ -119,6 +179,7 @@
 
   <body class="bg-[#F8FAFC] text-[#0A192F] dark:bg-[#091124] dark:text-slate-100 antialiased selection:bg-[#059669]/20 selection:text-[#059669]">
     <div id="root"></div>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
